@@ -340,3 +340,7 @@ Esto inserta un input():
 ```
 Código: >>> self.pmvcs_view.input_generic(text)
 ```
+
+## Ejemplos de implementación de PMVCS
+
+* [PMVCS Examples](https://github.com/gsmx64/pmvcs/tree/main/examples).
